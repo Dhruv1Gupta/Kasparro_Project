@@ -1,0 +1,327 @@
+[
+  {
+    "file_name": "Dhruv_Gupta_Resume.pdf",
+    "name": "DHRUV GUPTA",
+    "email": "dhruvg753@gmail.com",
+    "github_url": "https://github.com/Dhruv1Gupta",
+    "skills": [
+      "Languages",
+      "Python",
+      "SQL",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Backend",
+      "Django REST Framework",
+      "REST APIs",
+      "Authentication",
+      "CRUD",
+      "MVC",
+      "Frontend",
+      "ReactJS",
+      "Bootstrap",
+      "TailwindCSS",
+      "Responsive Web Design",
+      "DOM Manipulation",
+      "Databases",
+      "MySQL",
+      "PostgreSQL",
+      "Database Design",
+      "DDL/DML",
+      "Query Optimization",
+      "AI/ML & GenAI (In",
+      "Training)",
+      "Python (NumPy",
+      "Pandas",
+      "scikit-learn)",
+      "NLP",
+      "Generative AI",
+      "LLMs",
+      "Prompt Engi-",
+      "neering",
+      "RAG",
+      "Tools & Platforms",
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Postman",
+      "Linux (Ubuntu)",
+      "Concepts",
+      "OOP",
+      "Version Control",
+      "API Development",
+      "Data Integrity",
+      "Web Performance"
+    ],
+    "projects": [
+      "Chat Application\nJul 2026 - Aug 2026\nReactJS | Firebase (Auth & Firestore) | React Router | SCSS\n\u2022 Built a real-time one-to-one messaging web app using ReactJS and Firebase Firestore, leveraging live snapshot listeners to\ndeliver instant message updates without page reloads.\n\u2022 Implemented secure authentication and protected routing (login, register, profile) with Firebase Auth and React Router,\nrestricting app access to authenticated users only.\n\u2022 Developed core chat functionality including message editing, deletion, and emoji-based reactions, backed by structured\nFirestore CRUD operations for a full-featured messaging experience.\n\u2022 Designed a responsive, dark/light theme-switchable UI with modular SCSS components and live user presence (online/last-\nseen) tracking; deployed the app on Netlify for public access.",
+      "Student Management System\nMay 2026 - Jun 2026\nPython | MySQL | CRUD | OOP | Database Design\n\u2022 Engineered a console-based CRUD app in Python with MySQL for full student-record lifecycle management.\n\u2022 Designed a normalized schema with primary-key and CHECK constraints, ensuring end-to-end data integrity.\n\u2022 Built input-validation, exception-handling, and automated TXT file-backup modules for data reliability.\n\u2022 Applied OOP principles to architect reusable, modular code, reducing redundancy by an estimated 30%.",
+      "Personal Portfolio Website\nAug 2025 - Mar 2026\nHTML5 | CSS3 | JavaScript | Responsive Design | Web Performance\n\u2022 Developed a fully responsive portfolio website from scratch to showcase projects and skills, targeting visibility among\nrecruiters and hiring managers.\n\u2022 Integrated interactive JavaScript features \u2014 smooth scrolling, modal dialogs, and CSS animations \u2014 enhancing UX and\non-page engagement.\n\u2022 Optimized page-load performance via asset compression, deferred script loading, and elimination of render-blocking resources,\nachieving faster rendering times."
+    ],
+    "eligibility": {
+      "eligible": true,
+      "python_evidence": [
+        "django",
+        "numpy",
+        "pandas",
+        "python"
+      ],
+      "ai_agent_evidence": [
+        "agents",
+        "genai",
+        "generative ai",
+        "langchain",
+        "prompt engineering",
+        "rag"
+      ],
+      "reasons": []
+    },
+    "score": {
+      "total": 35,
+      "breakdown": {
+        "ai_project_depth": 9,
+        "python_backend": 12,
+        "cloud_fullstack": 4,
+        "github": 10,
+        "engineering_depth": 0
+      },
+      "evidence": {
+        "ai_project_depth": [
+          "genai",
+          "generative ai",
+          "rag"
+        ],
+        "python_backend": [
+          "python",
+          "django",
+          "postgresql"
+        ],
+        "cloud_fullstack": [
+          "react"
+        ],
+        "engineering_depth": []
+      },
+      "penalties": {
+        "shallow_ai_project": 0,
+        "parse_errors": 0
+      },
+      "pass_score": false
+    },
+    "github": {
+      "points": 10,
+      "username": "Dhruv1Gupta",
+      "public_repos": 30,
+      "error": null
+    },
+    "llm": {
+      "used": false,
+      "result": null,
+      "error": null
+    },
+    "parse_errors": []
+  },
+  {
+    "file_name": "Sintu_chauhan_DA_Resume.pdf",
+    "name": "SINTU CHAUHAN",
+    "email": "sintu20fr@gmail.com",
+    "github_url": null,
+    "skills": [
+      "BI Tools: Power BI (Power Query",
+      "Data Modelling",
+      "Visualization",
+      "Reports)",
+      "Python (",
+      "Data Cleaning EDA)",
+      "Excel (VLOOKUP",
+      "Pivot Table",
+      "Power Query",
+      "Advanced Formulas)",
+      "SQL (Joins",
+      "Subqueries",
+      "Window Functions) Tableau",
+      "Analytics: KPI & SLA Monitoring",
+      "Data Quality",
+      "Reporting Automation",
+      "Languages",
+      "English",
+      "Hindi",
+      "PROJECT NAME: STOCK MARKET",
+      "Collected and cleaned historical stock market data using SQL queries for efficient",
+      "extraction and transformation.",
+      "Built Excel models to calculate moving averages",
+      "volatility",
+      "and portfolio returns.",
+      "Designed interactive Tableau dashboards to visualize stock trends",
+      "sector performance",
+      "and trading volume patterns.",
+      "Developed Power BI reports integrating multiple datasets to track KPIs such as daily price",
+      "changes",
+      "risk metrics",
+      "and investment growth.",
+      "PROJECT NAME: HOSPITALITY ANALYTICS",
+      "Analyzed 134K+ hotel booking records to understand booking",
+      "revenue and occupancy",
+      "performance.",
+      "Created KPI reports for Total Bookings",
+      "Revenue Generated",
+      "Revenue Realized",
+      "Revenue Loss",
+      "and Occupancy.",
+      "Used PivotTables",
+      "Pivot Charts and Slicers to analyze hotel",
+      "city",
+      "room and booking performance.",
+      "Built an interactive Excel dashboard to present business insights and identify revenue loss from",
+      "cancellations and no-shows."
+    ],
+    "projects": [],
+    "eligibility": {
+      "eligible": false,
+      "python_evidence": [
+        "python"
+      ],
+      "ai_agent_evidence": [],
+      "reasons": [
+        "No AI/agentic evidence found"
+      ]
+    },
+    "score": {
+      "total": 3,
+      "breakdown": {
+        "ai_project_depth": 0,
+        "python_backend": 3,
+        "cloud_fullstack": 0,
+        "github": 0,
+        "engineering_depth": 0
+      },
+      "evidence": {
+        "ai_project_depth": [],
+        "python_backend": [
+          "python"
+        ],
+        "cloud_fullstack": [],
+        "engineering_depth": []
+      },
+      "penalties": {
+        "shallow_ai_project": 0,
+        "parse_errors": 0
+      },
+      "pass_score": false
+    },
+    "github": {
+      "points": 0,
+      "username": null,
+      "public_repos": 0,
+      "error": null
+    },
+    "llm": {
+      "used": false,
+      "result": null,
+      "error": null
+    },
+    "parse_errors": []
+  },
+  {
+    "file_name": "Vikas_Singh_Premium_Resume_Final.pdf",
+    "name": "VIKAS SINGH",
+    "email": "vikashly20030@gmail.com",
+    "github_url": "https://github.com/Vikas243506",
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "TensorFlow",
+      "PyTorch",
+      "LangChain",
+      "LangGraph",
+      "ChromaDB",
+      "FAISS",
+      "Hugging Face",
+      "Groq API",
+      "OpenAI API",
+      "FastAPI",
+      "Streamlit",
+      "Git",
+      "GitHub",
+      "Power BI",
+      "Tableau",
+      "MySQL",
+      "MongoDB",
+      "Key Achievements",
+      "\uf0b7",
+      "Gold Certificate in Statistics & Machine Learning",
+      "Certified in Python for Data Science",
+      "Built multiple AI/ML and RAG applications"
+    ],
+    "projects": [
+      "Customer Behavior Prediction + AI Assistant\n\u2022 Built ML model using Random Forest and XGBoost.\n\u2022 Integrated LLM assistant.\n\u2022 Achieved 87% prediction accuracy.\nAI Resume Analyzer & Job Matching System\n\u2022 Built NLP + LLM based resume matching platform.\n\u2022 Used LangChain, FAISS and semantic search.\n\u2022 Improved job matching accuracy.\nMarine GPT \u2013 AI Interview & Assessment Assistant\n\u2022 Developed RAG-based AI assistant.\n\u2022 Used Groq API, LangChain and ChromaDB.\n\u2022 Generates MCQs, interview, oral and theory questions.\n\u2022 Context-aware answers using retrieved knowledge.\nAI Engineering Career & Placement Platform (Upcoming)\n\u2022 Multi-agent AI platform for engineering students.\n\u2022 Resume Review Agent.\n\u2022 Interview Agent.\n\u2022 Career Roadmap Generator.",
+      "\u2022 AI Job Matching.\n\u2022 Recruiter Dashboard (Planned)."
+    ],
+    "eligibility": {
+      "eligible": true,
+      "python_evidence": [
+        "fastapi",
+        "numpy",
+        "pandas",
+        "python"
+      ],
+      "ai_agent_evidence": [
+        "agent",
+        "agentic",
+        "generative ai",
+        "langchain",
+        "langgraph",
+        "llm",
+        "multi-agent",
+        "openai",
+        "rag"
+      ],
+      "reasons": []
+    },
+    "score": {
+      "total": 47,
+      "breakdown": {
+        "ai_project_depth": 33,
+        "python_backend": 6,
+        "cloud_fullstack": 0,
+        "github": 8,
+        "engineering_depth": 0
+      },
+      "evidence": {
+        "ai_project_depth": [
+          "llm",
+          "agent",
+          "rag",
+          "langchain",
+          "langgraph",
+          "multi-agent"
+        ],
+        "python_backend": [
+          "python",
+          "fastapi"
+        ],
+        "cloud_fullstack": [],
+        "engineering_depth": []
+      },
+      "penalties": {
+        "shallow_ai_project": 0,
+        "parse_errors": 0
+      },
+      "pass_score": false
+    },
+    "github": {
+      "points": 8,
+      "username": "Vikas243506",
+      "public_repos": 4,
+      "error": null
+    },
+    "llm": {
+      "used": false,
+      "result": null,
+      "error": null
+    },
+    "parse_errors": []
+  }
+]
